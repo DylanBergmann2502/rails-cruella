@@ -10,7 +10,7 @@ gem "redis", "~> 6.0"
 gem "aws-sdk-s3", require: false
 
 # Web Server & Performance
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 gem "bootsnap", require: false
 gem "thruster", require: false
 
@@ -22,12 +22,12 @@ gem "sidekiq-cron", "~> 2.4"
 gem "rodauth-rails", "~> 2.2"
 gem "pundit", "~> 2.5"
 gem "argon2", "~> 2.3", require: false
-gem "jwt", "~> 3.3", require: false
+gem "jwt", "~> 3.4", require: false
 gem "sequel-activerecord_connection", "~> 2.0", require: false
-gem "tilt", "~> 2.9", require: false
+gem "tilt", "~> 2.10", require: false
 
 # API & Serialization
-gem "dry-validation", "~> 1.11"
+gem "dry-validation", "~> 1.12"
 gem "rack-cors"
 gem "blueprinter", "~> 1.3"
 
@@ -71,5 +71,5 @@ group :development, :test do
 
   # Test Utilities
   gem "shoulda-matchers", "~> 8.0"
-  gem "webmock", "~> 3.38"
+  gem "webmock", "~> 5.1"
 end
