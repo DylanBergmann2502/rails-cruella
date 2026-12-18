@@ -86,7 +86,7 @@ services:
     command: /start-sidekiq-web
 
   garage:
-    image: dxflrs/garage:v2.5.0
+    image: dxflrs/garage:v2.6.0
     container_name: garage
     volumes:
       - ../../deploy/local/compose/garage/garage.toml:/etc/garage.toml:ro
@@ -101,15 +101,3 @@ services:
     ports:
       - "3900:3900"
       - "3903:3903"
-
-  garage_webui:
-    image: khairul169/garage-webui:latest
-    container_name: garage_webui
-    depends_on:
-      - garage
-    volumes:
-      - ../../deploy/local/compose/garage/garage.toml:/etc/garage.toml:ro
-    environment:
-      - GARAGE_ADMIN_TOKEN=b8b4901892035bfd7a098412c4135523a43bec6628ef3029319a915ae5ec3e59
-    ports:
-      - "3909:3909"
